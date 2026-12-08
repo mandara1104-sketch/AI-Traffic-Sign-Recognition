@@ -1,0 +1,175 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #101827, #172554);
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Header */
+
+header {
+    padding: 30px 10px;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 17px;
+    color: #cbd5e1;
+}
+
+/* Main Section */
+
+.main-box {
+    background: #1e293b;
+    padding: 40px 25px;
+    border-radius: 18px;
+    max-width: 650px;
+    margin: 25px auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.main-box h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: #f8fafc;
+}
+
+.description {
+    color: #cbd5e1;
+    font-size: 15px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* Upload Section */
+
+.upload-box {
+    background: #0f172a;
+    border: 2px dashed #38bdf8;
+    border-radius: 12px;
+    padding: 30px 15px;
+    margin-bottom: 25px;
+}
+
+.upload-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+input[type="file"] {
+    max-width: 100%;
+    color: white;
+    padding: 10px;
+}
+
+.upload-text {
+    color: #94a3b8;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* Image Preview */
+
+#preview {
+    display: none;
+    max-width: 250px;
+    max-height: 220px;
+    object-fit: contain;
+    margin: 20px auto 0;
+    border-radius: 12px;
+    border: 2px solid #38bdf8;
+}
+
+/* Recognition Button */
+
+button {
+    background: #0284c7;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0369a1;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Prediction Result */
+
+.result-box {
+    background: #0f172a;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+.result-box h2 {
+    color: #38bdf8;
+}
+
+#result {
+    color: #cbd5e1;
+    font-size: 16px;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 35px;
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    .main-box {
+        padding: 25px 15px;
+    }
+
+    button {
+        width: 100%;
+    }
+}

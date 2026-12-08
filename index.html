@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Traffic Sign Recognition</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🚦 AI Traffic Sign Recognition</h1>
+
+            <p>
+                Intelligent Traffic Sign Detection Using Artificial Intelligence
+            </p>
+        </header>
+
+        <main class="main-box">
+
+            <h2>Upload Traffic Sign Image</h2>
+
+            <p class="description">
+                Select a traffic sign image from your computer
+                to recognize it using AI.
+            </p>
+
+            <div class="upload-box">
+
+                <div class="upload-icon">📸</div>
+
+                <input
+                    type="file"
+                    id="imageInput"
+                    accept="image/*"
+                >
+
+                <p class="upload-text">
+                    Choose your traffic sign image
+                </p>
+
+                <img
+                    id="preview"
+                    alt="Selected traffic sign preview"
+                    style="display: none; max-width: 300px;"
+                >
+
+            </div>
+
+            <button id="predictButton">
+                Recognize Traffic Sign
+            </button>
+
+            <div class="result-box">
+
+                <h2>Prediction Result</h2>
+
+                <p id="result">
+                    Your prediction will appear here.
+                </p>
+
+            </div>
+
+        </main>
+
+        <footer>
+            <p>AI Traffic Sign Recognition Mini Project</p>
+            <p>Developed using HTML, CSS, JavaScript, Python and AI</p>
+        </footer>
+
+    </div>
+
+    <!-- Connect JavaScript -->
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
